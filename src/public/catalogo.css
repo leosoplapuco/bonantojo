@@ -1,0 +1,20 @@
+body { margin: 0; background: #FFF6EE; }
+.tienda { max-width: 900px; margin: 0 auto; padding: 16px 16px 100px;
+  font-family: system-ui, sans-serif; color: #4E2D1F; }
+.tienda header { text-align: center; }
+.tienda header img { width: 180px; }
+.tienda h1 { font-size: 1.5rem; }
+.tienda nav { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 12px; }
+.tienda button { border: 0; border-radius: 24px; padding: 10px 16px; min-width: 44px;
+  min-height: 44px; background: #FFDDC2; color: #4E2D1F; cursor: pointer; }
+.tienda button.activo { background: #835541; color: #fff; }
+.tienda main { display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.tienda article { background: #fff; border-radius: 18px; padding: 10px; }
+.tienda article img, .sin-foto { width: 100%; aspect-ratio: 1; object-fit: cover;
+  border-radius: 12px; background: #FFDDC2; }
+.tienda h2 { font-size: 1rem; margin: 8px 0 0; }
+.cantidad { display: flex; align-items: center; justify-content: space-between; }
+.whatsapp { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 868px;
+  margin: auto; background: #835541; color: #fff; text-align: center;
+  padding: 16px; border-radius: 30px; text-decoration: none; font-weight: 600; }
